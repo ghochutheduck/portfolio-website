@@ -1,0 +1,16 @@
+.claude/settings.local.json
+
+# Private working notes, not for the public repo
+HANDOFF.md
+handoff-pagenav-scroll.md
+copy/
+
+# Dev-only / superseded files
+_server.js
+_headline-preview.html
+layout-fold.html
+
+# Raw/unused originals in Assets are added explicitly, file by file, not with
+# git add -A — see the deploy notes. This keeps personal screenshots and
+# unused source material out of the public repo without needing this file to
+# track every used/unused split by hand.
